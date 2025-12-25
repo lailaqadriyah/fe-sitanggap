@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "502790586760",
+    "project_id": "sitanggap-160be",
+    "storage_bucket": "sitanggap-160be.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:502790586760:android:02bc87f47ceb3f5e2dba3d",
+        "android_client_info": {
+          "package_name": "com.example.sitanggapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCBSYHoD894io_DwJqbrbyR72whRj_wxw8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
